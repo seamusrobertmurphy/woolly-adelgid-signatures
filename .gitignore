@@ -86,3 +86,9 @@ INDEX.md
 # Ignored here as a second line of defence, per the 2026-08-14 task request.
 .ads/
 dev_key
+
+# Working folders kept off GitHub
+05.scripts/
+05.tasks/
+scripts/
+tasks/
